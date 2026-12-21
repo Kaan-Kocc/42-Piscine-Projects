@@ -62,7 +62,7 @@ void	ft_sort_params(int argc, char **argv)
 int	main(int argc, char **argv)
 {
 	int	i;
-	
+
 	if (argc > 1)
 	{
 		ft_sort_params(argc, argv);
