@@ -10,8 +10,6 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-
-
 char	*ft_strlowcase(char *str)
 {
 	int	i;
@@ -25,4 +23,3 @@ char	*ft_strlowcase(char *str)
 	}
 	return (str);
 }
-
