@@ -84,6 +84,8 @@ char	*ft_strjoin(int size, char **strs, char *sep)
 		dest = malloc(sizeof(char) * 1);
 		if (!dest)
 			return (NULL);
+		dest[0] = '\0';
+		return (dest);
 	}
 	total_length = ft_len_strs(strs, size) + ft_len_sep(sep) * (size - 1);
 	dest = malloc(sizeof(char) * (total_length + 1));
