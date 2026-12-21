@@ -40,7 +40,3 @@ void	ft_putnbr(int nb)
 		ft_write(nb + 48);
 	}
 }
-int main()
-{
-	ft_putnbr(-2147483648);
-}
