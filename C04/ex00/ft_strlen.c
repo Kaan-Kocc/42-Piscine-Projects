@@ -10,7 +10,6 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
 int	ft_strlen(char *str)
 {
 	int	count;
@@ -21,8 +20,4 @@ int	ft_strlen(char *str)
 		count++;
 	}
 	return (count);
-}
-int main ()
-{
-	printf("%d",ft_strlen("Hello"));
 }
