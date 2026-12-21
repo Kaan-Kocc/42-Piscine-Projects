@@ -19,7 +19,7 @@ int	ft_sqrt(int nb)
 		return (0);
 	else
 	{
-		while (i * i <= nb)
+		while (i <= nb / i)
 		{
 			if (nb == i * i)
 				return (i);
